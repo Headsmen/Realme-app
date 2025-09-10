@@ -1,0 +1,18 @@
+*{
+  font-family: "Poppins", sans-serif;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+
+
+.main-wrapper {
+  min-height: 100vh;
+  padding-left: 240px;
+  padding-right: 240px;
+}
+
+.section-body {
+  background-color: #F3F3F3;
+}

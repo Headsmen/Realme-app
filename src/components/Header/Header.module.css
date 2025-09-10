@@ -1,0 +1,37 @@
+.logContentLogoContainer {
+  display: flex;
+  gap: 44px;
+}
+
+.headerWrapper {
+  display: flex;
+  padding-top: 36px;
+  background-color: #fff;
+  justify-content: space-between;
+}
+
+.navListContainer {
+  display: flex;
+  gap: 34px;
+  list-style-type: none;
+}
+
+.navListContainer {
+  display: flex;
+}
+
+.containerItem {
+  color: #393e46;
+  font-size: 17px;
+  font-weight: 400;
+}
+
+.imgContainer {
+  display: flex;
+  gap: 32px;
+}
+
+.containerImg {
+  width: 23px;
+  height: 23px;
+}
