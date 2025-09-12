@@ -19,9 +19,9 @@ const Header = () => {
         </nav>
       </section>
       <section className={styles.imgContainer}>
-        <img className={styles.containerImg} src="./iconsearch.svg" alt="" />
-        <img className={styles.containerImg} src="./iconcart.svg" alt="" />
-        <img className={styles.containerImg} src="./iconuser.png" alt="" />
+        <img className={styles.containerImg} src="/public/iconsearch.svg" alt="" />
+        <img className={styles.containerImg} src="/public/iconcart.svg" alt="" />
+        <img className={styles.containerImg} src="/public/iconuser.png" alt="" />
       </section>
     </header>
   );

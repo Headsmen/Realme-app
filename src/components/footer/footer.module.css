@@ -1,0 +1,31 @@
+.PaddingFooter {
+  background-color: #fff;
+  padding-left: 300px;
+  padding-right: 240px;
+}
+
+.footerMain {
+  display: flex;
+  gap: 20px;
+}
+
+.blockUnderFooter {
+  display: flex;
+  gap: 130px;
+  margin-top: 45px;
+}
+
+.blockFooterUnderText {
+  width: 240px;
+  height: 247px;
+}
+
+.textMain {
+  font-size: 21px;
+  font-weight: 500;
+}
+
+.textUnderMain {
+  font-size: 19px;
+  font-weight: 300;
+}

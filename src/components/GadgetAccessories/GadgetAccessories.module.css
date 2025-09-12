@@ -1,0 +1,23 @@
+.paddingItem {
+    display: flex;
+    padding-left: 240px;
+    padding-right: 240px;
+    gap: 20px;
+}
+
+.blockPhone {
+    margin-top: 58px;
+    width: 315px;
+    height: 278px;
+    display: flex;
+    background-color: #fff;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.pItem {
+    font-size: 30px;
+    font-weight: 500;    
+}

@@ -1,0 +1,42 @@
+.paddingItem {
+    padding-left: 240px;
+    padding-right: 240px;
+    margin-bottom: 60px;
+}
+
+.CenterElement {
+    flex-direction: column;
+    text-align: center;
+}
+
+.centerTagP{
+    font-size: 55px; 
+    font-weight: 500;
+}
+
+.undercenterTagP{
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.banner {
+    width: 650px;
+    height: 444px;
+}
+
+.Banners {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    text-align: center;
+    align-items: center; 
+    margin-top: 38px;
+
+}
+
+.marginBottom{
+    background: #fff;
+    width: 100%;
+    height: 40px;
+
+}

@@ -5,14 +5,11 @@
   box-sizing: border-box;
 }
 
-
+body {
+  background-color: #F3F3F3;
+}
 
 .main-wrapper {
   min-height: 100vh;
-  padding-left: 240px;
-  padding-right: 240px;
-}
 
-.section-body {
-  background-color: #F3F3F3;
 }

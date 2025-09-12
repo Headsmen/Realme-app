@@ -1,0 +1,32 @@
+/* .paddingItem {
+  background-color: #fff;
+  padding-left: 300px;
+  padding-right: 240px;
+} */
+
+.BlockFooter {
+  /* gap: 20px; */
+  flex-direction: row
+}
+
+.textMain {
+  font-size: 21px;
+  font-weight: 500;
+}
+
+.textDescriotion {
+  font-size: 16px;
+  font-weight: 300;
+}
+
+.miniBlockText {
+  width: 315px;
+  height: 125px;
+  display: flex;
+  background-color: #f3f3f3;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+  flex-direction: column;
+  border-radius: 30px;
+}

@@ -1,22 +1,19 @@
 import { useState } from "react";
 import "./App.css";
-import Header from "./components/Header/Header";
-import { Routes, Route, Link } from "react-router-dom";
-import RealmePresentation from "./components/RealmePresentation/RealmePresentation";
-import { ButtonComponent } from "./components/Button/Button";
-import {GadgetAccessories} from "./components/GadgetAccessories/GadgetAccessories"
-
+import { Router, Routes, Route } from "react-router-dom";
+import { MainPage } from "../src/pages/MainPage";
+import LayoutPageDetails from "./components/LayoutPageDetails/LayoutPageDetails";
+import Layout from "./components/Layouts/Layout";
 
 function App() {
   return (
-    <main className="main-wrapper">
-      <Header />
-      <RealmePresentation />
-      <section className="section-body">
-        <GadgetAccessories></GadgetAccessories>
-      </section>
-    </main>
-
+    <Layout>
+      <Routes>
+        <Route path="/" element={<MainPage />} />
+        {/* <Route path="*" element={<NotFound />} /> */}
+        <Route path="/phoneDetail/:id" element={<LayoutPageDetails />} />
+      </Routes>
+    </Layout>
   );
 }
 

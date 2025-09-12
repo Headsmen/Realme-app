@@ -1,0 +1,35 @@
+.container{
+    background: #fff;
+    width: 315px;
+    height: 443px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 3rem;
+}
+
+.imgSize {
+    width: 165px;
+    height: 198px;
+    
+}
+
+.textMain{
+    font-size: 50px;
+    font-weight: 500;
+}
+
+.underTextMain {
+    font-size: 16px;
+    font-weight: 300;
+
+}
+
+.price {
+    font-size: 20px;
+    font-weight: 700;
+    margin-top: 6px;
+    margin-bottom: 16px;
+}
