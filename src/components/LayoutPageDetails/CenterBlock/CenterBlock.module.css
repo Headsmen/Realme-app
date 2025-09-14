@@ -1,5 +1,5 @@
 body {
-    background-color: #fff;
+background-color: #fff;
 }
 
 .paddingItem {
@@ -8,27 +8,33 @@ body {
 }
 
 .centerText {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin-top: 60px;
-    gap: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 60px;
+  gap: 40px;
 }
 
 .boldtext {
-    font-size: 17px;
-    font-weight: 600;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.swiperAndProductInfo{
+  margin-left: 100px;
+  display: flex;
+  gap: 133px;
 }
 
 .slimText {
-    font-size: 17px;
-    font-weight: 300;
+  font-size: 17px;
+  font-weight: 300;
 }
 
-.imgStyle{
-    margin-top: 40px;
-    width: 426px;
-    height: 511px;
+.imgStyle {
+  margin-top: 40px;
+  width: 320px;
+  height: 511px;
 }
 
 /* CenterBlock.module.css */
@@ -50,15 +56,9 @@ body {
   margin-bottom: 8px;
 }
 
-.slimText {
-  font-size: 16px;
-  /* color: #666; */
-}
-
 .swipperMain {
-    display: flex;
-    flex-direction: column;
-
+  display: flex;
+  flex-direction: column;
 }
 
 /* Стили для Swiper */
@@ -70,7 +70,9 @@ body {
   width: 100%;
   height: 400px;
   object-fit: contain;
+  width: 365px;
 }
+
 
 /* Кастомизация навигации
 .customSwiper :global(.swiper-button-next),
@@ -112,7 +114,7 @@ body {
   .swiperImage {
     height: 300px;
   }
-  
+
   .customSwiper :global(.swiper-button-next),
   .customSwiper :global(.swiper-button-prev) {
     display: none;
@@ -123,27 +125,84 @@ body {
   .swiperImage {
     height: 250px;
   }
-  
+
   .paddingItem {
     padding: 15px;
   }
-  
+
   .boldText {
     font-size: 20px;
   }
 }
 
-.blockMiniImg{
-    width: 400px;
-    height: 135px;
-    display: flex;
-    border: 1px solid #0000001A;
-    border-radius: 30px;
-    align-items: center;
-    
+.blockMiniImg {
+  width: 350px;
+  height: 135px;
+  display: flex;
+  border: 1px solid #0000001a;
+  border-radius: 30px;
+  align-items: center;
+  justify-content: center;
+  
 }
 
 .blockMiniImg img {
-    width: 100px;
-    height: 100px;
+  width: 80px;
+  height: 80px;
 }
+
+.productName {
+  font-size: 56px;
+  font-weight: 300;
+}
+
+.productPrice {
+  font-size: 36px;
+  font-weight: 700;
+}
+.colorSection{
+  margin-top: 35px;
+}
+.textColor{
+  font-size: 30px;
+  font-weight: 600;
+}
+
+.colorOptions {
+  font-size: 17px;
+  font-weight: 400;
+  margin-top: 20px;
+}
+
+.configLabel {
+  font-size: 30px;
+  font-weight: 600;
+}
+
+.configSection {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+}
+
+.configMemory {
+  margin-top: 20px;
+  gap: 18px;
+}
+
+.quantitySection {
+  margin-top: 30px;
+}
+
+.unitLabel {
+
+  font-size: 30px;
+  font-weight: 600;
+}
+
+.busketBtn {
+  display: flex;
+  margin-top: 25px;
+  gap: 20px;
+}
+

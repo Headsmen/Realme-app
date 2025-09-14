@@ -4,10 +4,17 @@ export interface RealmeProduct {
   name: string;
   price: string;
   textColor: string;
-  color: string[];
+  color: {
+    value: string,
+    label: string,
+    color: string
+  }[]
   config: string;
   unit: string;
-  quantity: string;
+  memory: {
+    value: string,
+    label: string,
+  }[]
   imgBlock: string[];
 }
 

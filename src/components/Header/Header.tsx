@@ -1,12 +1,13 @@
 import React from "react";
 import styles from "./Header.module.css";
+import { Link } from "react-router-dom";
 
 const Header = () => {
   return (
     <header className={styles.headerWrapper}>
       <section className={styles.logContentLogoContainer}>
         <div className={styles.logContainer}>
-          <img src="./logo.svg" alt="" className="logo" />
+          <img src="/public/logo.svg" alt="" className="logo" />
         </div>
 
         <nav className={styles.navContainer}>
@@ -20,7 +21,9 @@ const Header = () => {
       </section>
       <section className={styles.imgContainer}>
         <img className={styles.containerImg} src="/public/iconsearch.svg" alt="" />
-        <img className={styles.containerImg} src="/public/iconcart.svg" alt="" />
+        <Link to={'/busket'} >        
+        <img className={styles.containerImg}  src="/public/iconcart.svg" alt="" />
+        </Link>
         <img className={styles.containerImg} src="/public/iconuser.png" alt="" />
       </section>
     </header>
